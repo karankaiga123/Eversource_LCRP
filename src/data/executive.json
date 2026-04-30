@@ -1,0 +1,31 @@
+{
+  "kpis": {
+    "capexPlan": { "value": 25.1, "target": 26.5, "unit": "B", "status": "yellow" },
+    "rateBaseCagr": { "value": 6.2, "target": "5-7", "unit": "%", "status": "green" },
+    "regulatoryApproval": { "value": 73, "unit": "%", "status": "yellow" },
+    "billImpact": { "value": 2.1, "unit": "%", "status": "green" },
+    "wacc": { "value": 7.8, "target": "7.2-7.5", "unit": "%", "status": "yellow" },
+    "hostingCapacity": { "value": 2.8, "queue": 1.2, "unit": "GW", "status": "green" }
+  },
+  "capexByYear": {
+    "labels": ["2026","2027","2028","2029","2030"],
+    "budgeted": [5.2, 5.3, 5.4, 5.3, 5.2],
+    "actual": [5.1, 5.0, 5.2, null, null]
+  },
+  "rateBaseGrowth": {
+    "labels": ["2024","2025","2026","2027","2028","2029","2030"],
+    "actual": [198, 208, 221, 234, 248, 263, 279],
+    "target": [198, 209, 220, 232, 246, 262, 279]
+  },
+  "capexByCategory": {
+    "labels": ["Aging Infrastructure","Grid Modernization","DER Enablement","New Service/Other"],
+    "values": [9.2, 8.1, 4.5, 3.3],
+    "colors": ["#185FA5","#0F6E56","#D85A30","#BA7517"]
+  },
+  "risks": [
+    { "id": 1, "title": "Regulatory Disallowance", "severity": "red", "exposure": "$200–400M", "mitigation": "Strengthen rate-case narrative", "owner": "Regulatory Affairs", "due": "May 15, 2026" },
+    { "id": 2, "title": "Supply-Chain Delays", "severity": "yellow", "exposure": "Transformer LT 18mo", "mitigation": "Long-lead procurement Q3", "owner": "Procurement", "due": "Q3 2026" },
+    { "id": 3, "title": "EV Adoption Outpaces Forecast", "severity": "yellow", "exposure": "+25% risk", "mitigation": "Monthly tracking; hosting studies", "owner": "DER Planning", "due": "Ongoing" },
+    { "id": 4, "title": "Rate Shock (Bill >3%)", "severity": "green", "exposure": "Bill impact 2.1%", "mitigation": "ESMP tracker spreads recovery", "owner": "Finance", "due": "Ongoing" }
+  ]
+}

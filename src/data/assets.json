@@ -1,0 +1,51 @@
+{
+  "kpis": {
+    "saidi": { "value": 84, "benchmark": 80, "prior": 81, "status": "yellow" },
+    "saifi": { "value": 1.12, "benchmark": 1.2, "prior": 1.18, "status": "green" },
+    "eolPercent": { "value": 38, "target": 25, "targetYear": 2030, "status": "red" },
+    "replacementPace": { "value": 94, "unit": "%", "detail": "186 mi cable", "status": "green" },
+    "stormHardening": { "value": 61, "unit": "%", "target": 100, "targetYear": 2028, "status": "yellow" },
+    "floodRisk": { "value": 14, "hardened": 8, "total": 22, "status": "red" }
+  },
+  "saidiSaifiTrend": {
+    "labels": ["May","Jun","Jul","Aug","Sep","Oct","Nov","Dec","Jan","Feb","Mar","Apr"],
+    "saidi": [76, 79, 88, 90, 85, 81, 83, 87, 82, 80, 83, 84],
+    "saifi": [1.09, 1.12, 1.21, 1.25, 1.18, 1.14, 1.15, 1.20, 1.13, 1.10, 1.11, 1.12],
+    "saidiTarget": 80,
+    "saifiTarget": 1.2
+  },
+  "ageDistribution": {
+    "classes": ["Poles","Transformers","UG Cable","Substations"],
+    "young": [22, 35, 41, 18],
+    "mid": [40, 41, 35, 44],
+    "eol": [38, 24, 24, 38]
+  },
+  "conditionScores": [
+    { "name": "Poles", "score": 62, "color": "#BA7517" },
+    { "name": "Transformers", "score": 71, "color": "#3B6D11" },
+    { "name": "UG Cable", "score": 76, "color": "#185FA5" },
+    { "name": "Reclosers", "score": 40, "color": "#A32D2D" },
+    { "name": "Substations", "score": 66, "color": "#3B6D11" }
+  ],
+  "stormHardeningProgress": [
+    { "label": "Underground cable (miles)", "actual": 186, "target": 198 },
+    { "label": "Distribution poles", "actual": 4820, "target": 5200 },
+    { "label": "Transformers replaced", "actual": 1140, "target": 1400 },
+    { "label": "Vegetation (acres)", "actual": 38200, "target": 42000 },
+    { "label": "Substations flood-hardened", "actual": 8, "target": 22 },
+    { "label": "Reclosers (automation)", "actual": 610, "target": 800 }
+  ],
+  "feederReliability": [
+    { "area": "North MA — 13.2 kV", "saidi": 72, "saifi": 0.98, "customers": 142000, "trend": "improving", "status": "green" },
+    { "area": "South MA — 13.2 kV", "saidi": 91, "saifi": 1.22, "customers": 118000, "trend": "worsening", "status": "red" },
+    { "area": "Connecticut — 13.2 kV", "saidi": 88, "saifi": 1.15, "customers": 98000, "trend": "flat", "status": "yellow" },
+    { "area": "North MA — 4 kV", "saidi": 104, "saifi": 1.31, "customers": 54000, "trend": "worsening", "status": "red" },
+    { "area": "South MA — 4 kV", "saidi": 97, "saifi": 1.19, "customers": 47000, "trend": "flat", "status": "yellow" },
+    { "area": "Rhode Island — 13.2 kV", "saidi": 69, "saifi": 0.91, "customers": 62000, "trend": "improving", "status": "green" }
+  ],
+  "cableReplacement": {
+    "labels": ["2022","2023","2024","2025","2026","2027","2028","2029","2030"],
+    "actual": [110, 240, 400, 560, 680, null, null, null, null],
+    "plan":   [120, 260, 420, 580, 720, 920, 1100, 1340, 1580]
+  }
+}

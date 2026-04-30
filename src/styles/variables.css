@@ -1,0 +1,60 @@
+:root {
+  /* Colors */
+  --color-blue-50: #eef2ff;
+  --color-blue-400: #6366f1;
+  --color-blue-600: #4f46e5;
+  --color-blue-800: #3730a3;
+
+  --color-teal-400: #2dd4bf;
+  --color-teal-600: #0d9488;
+
+  --color-amber-400: #fbbf24;
+  --color-amber-600: #d97706;
+
+  --color-red-400: #f87171;
+  --color-red-600: #dc2626;
+
+  --color-green-400: #4ade80;
+  --color-green-600: #16a34a;
+  --color-green-800: #315c2b; /* Match the dark green in the mockup */
+
+  --color-gray-50: #f9fafb;
+  --color-gray-100: #f3f4f6;
+  --color-gray-400: #9ca3af;
+  --color-gray-600: #4b5563;
+
+  /* Semantic */
+  --status-green: var(--color-green-600);
+  --status-yellow: var(--color-amber-600);
+  --status-red: var(--color-red-600);
+  --status-green-bg: #dcfce7;
+  --status-yellow-bg: #fef3c7;
+  --status-red-bg: #fee2e2;
+
+  /* Backgrounds */
+  --bg-primary: #ffffff;
+  --bg-secondary: var(--color-gray-50);
+  --bg-tertiary: var(--color-gray-100);
+
+  /* Text */
+  --text-primary: #111827;
+  --text-secondary: #6b7280;
+  --text-tertiary: #9ca3af;
+
+  /* Borders */
+  --border-light: #e5e7eb;
+  --border-medium: #d1d5db;
+
+  /* Spacing & Shapes */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.025);
+
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}

@@ -1,0 +1,57 @@
+{
+  "kpis": {
+    "hostingCapacity": { "value": 2.8, "queue": 1.2, "unit": "GW", "status": "green" },
+    "solarYTD": { "value": 420, "plan": 380, "unit": "MW", "status": "green" },
+    "evFeeders": { "value": 61, "unit": "%", "target": 80, "targetYear": 2028, "status": "yellow" },
+    "amiDeployment": { "value": 78, "installed": 1.24, "total": 1.59, "unit": "M meters", "status": "yellow" },
+    "dermsAssets": { "value": 4820, "responseTime": 1.4, "unit": "assets", "status": "green" },
+    "gridModRoi": { "value": 2.4, "npv": 1.8, "payback": 6.2, "unit": "x BCR", "status": "green" }
+  },
+  "hostingScenarios": {
+    "years": ["2024","2025","2026","2027","2028","2029","2030"],
+    "base":  { "hosting": [2.2,2.4,2.6,2.8,3.2,3.6,4.1], "queue": [0.8,0.9,1.0,1.2,1.5,1.9,2.6] },
+    "high":  { "hosting": [2.2,2.5,2.8,3.2,3.7,4.3,5.0], "queue": [0.8,1.1,1.4,1.8,2.4,3.1,4.0] },
+    "low":   { "hosting": [2.2,2.3,2.4,2.6,2.8,3.1,3.5], "queue": [0.8,0.8,0.9,1.0,1.1,1.3,1.6] },
+    "constraintThreshold": 3.8
+  },
+  "derQueue": {
+    "labels": ["Solar PV","Battery storage","EV charging","Heat pumps"],
+    "values": [480, 290, 260, 170],
+    "colors": ["#185FA5","#3B6D11","#D85A30","#BA7517"]
+  },
+  "feederReadiness": [
+    { "label": "EV Level 2 clusters ready", "pct": 61, "color": "#185FA5" },
+    { "label": "EV DC fast-charge ready", "pct": 34, "color": "#BA7517" },
+    { "label": "Heat pump load-ready", "pct": 72, "color": "#3B6D11" },
+    { "label": "Substation capacity for EV", "pct": 54, "color": "#BA7517" },
+    { "label": "Volt/VAR optimization live", "pct": 81, "color": "#185FA5" },
+    { "label": "Distribution automation live", "pct": 76, "color": "#185FA5" }
+  ],
+  "amiByRegion": [
+    { "region": "North MA", "pct": 92, "meters": "368K", "color": "#3B6D11" },
+    { "region": "South MA", "pct": 74, "meters": "296K", "color": "#BA7517" },
+    { "region": "Connecticut", "pct": 68, "meters": "272K", "color": "#BA7517" },
+    { "region": "Rhode Island", "pct": 88, "meters": "176K", "color": "#3B6D11" },
+    { "region": "Remote/rural", "pct": 51, "meters": "51K", "color": "#A32D2D" }
+  ],
+  "amiDeploymentByYear": {
+    "labels": ["2022","2023","2024","2025","2026","2027 (target)"],
+    "deployed": [280, 520, 800, 1020, 1240, null],
+    "target":   [300, 560, 850, 1100, 1350, 1590]
+  },
+  "gridModRoi": [
+    { "category": "O&M savings", "npv": 432, "color": "#185FA5" },
+    { "category": "Peak deferral value", "npv": 348, "color": "#3B6D11" },
+    { "category": "Outage cost avoided", "npv": 288, "color": "#BA7517" },
+    { "category": "Loss reduction", "npv": 210, "color": "#0F6E56" },
+    { "category": "Regulatory compliance", "npv": 174, "color": "#534AB7" },
+    { "category": "DER enablement revenue", "npv": 150, "color": "#185FA5" }
+  ],
+  "derQueueByRegion": [
+    { "region": "North MA", "total": 340, "solar": 160, "storage": 95, "ev": 85, "approvalRate": 88, "status": "green" },
+    { "region": "South MA", "total": 290, "solar": 120, "storage": 80, "ev": 90, "approvalRate": 72, "status": "yellow" },
+    { "region": "Connecticut", "total": 310, "solar": 140, "storage": 70, "ev": 100, "approvalRate": 79, "status": "yellow" },
+    { "region": "Rhode Island", "total": 180, "solar": 55, "storage": 40, "ev": 85, "approvalRate": 91, "status": "green" },
+    { "region": "Remote/rural", "total": 80, "solar": 5, "storage": 5, "ev": null, "approvalRate": 62, "status": "red" }
+  ]
+}
